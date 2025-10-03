@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.gameContainer {
+    background-image: url(image1.jpg);
+    background-repeat: no-repeat;
+    background-size: 100vw 100vh;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+
+}
+.play{
+    padding-top:150px ;
+   justify-content: center;
+   text-align: center;
+   font-size: large;
+   font-family:fantasy;
+   font-size:xx-large;
+   
+}
+
+
+
+
+.dino {
+    background-image: url(dino.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 12vw;
+    /* responsive width */
+    height: 18vh;
+    /* responsive height */
+    position: absolute;
+    bottom: 0;
+    left: 5vw;
+}
+
+.obstacle {
+    width: 9vw;
+    height: 16vh;
+    background-image: url(tor.png);
+    background-size: cover;
+    position: absolute;
+    bottom: 0;
+    left: 44vw;
+}
+
+.animateDino {
+    animation: dino 0.6s linear;
+}
+
+.obstacleAni {
+    animation: obstacleAni 5s linear infinite;
+}
+
+.gameOver {
+    position: relative;
+    top: 8vh;
+    font-size: 4vw;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #fff;
+    text-shadow: 2px 2px 5px black;
+}
+
+#scoreCont {
+    font-size: 2vw;
+    color: #cae7a8;
+    font-weight: bold;
+    position: absolute;
+    right: 5vw;
+    top: 5vh;
+    border: 2px solid black;
+    padding: 1vh 1vw;
+    font-family: sans-serif;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+}
+
+@keyframes dino {
+    0% {
+        bottom: 0;
+    }
+
+    50% {
+        bottom: 40vh;
+        /* responsive jump */
+    }
+
+    100% {
+        bottom: 0;
+    }
+}
+
+@keyframes obstacleAni {
+    0% {
+        left: 100vw;
+    }
+
+    100% {
+        left: -10vw;
+    }
+}
